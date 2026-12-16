@@ -8,7 +8,7 @@ https://24-blog.github.io/aed/asymmetry
 ![](logic.svg) 
 
 
-| lean4検証用 | 
+| lean4 検証用ファイル | 
 | :--- |
 | https://24-blog.github.io/aed/logic.lean |
 
