@@ -7,8 +7,10 @@ https://24-blog.github.io/aed/asymmetry
 #### 論理構造図
 ![](logic.svg) 
 
-#### lean4検証用
-https://24-blog.github.io/aed/logic.lean
+
+| lean4検証用 | 
+| :--- |
+| https://24-blog.github.io/aed/logic.lean |
 
 
 ⚠️COPYRIGHT<br>
